@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>EilishTV</title>
+
+<style>
+body {
+    margin: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #000;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 500px;
+    padding: 50px;
+
+    background:
+        linear-gradient(to right, rgba(0,0,0,0.9), rgba(0,0,0,0.2)),
+        linear-gradient(to top, #111, transparent),
+        url("banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h2 {
+    font-size: 55px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.info-btn {
+    background: #555;
+    color: white;
+}
+
+.row {
+    padding: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 200px;
+    height: 280px;
+    background: #222;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>EilishTV</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Shows</a>
+<a href="#">Movies</a>
+</nav>
+</header>
+
+
+<section class="hero">
+
+<h2>HIT ME HARD AND SOFT</h2>
+
+<p>Stream Billie Eilish content.</p>
+
+<div class="buttons">
+    <a href="video.html">
+        <button>▶ Play</button>
+    </a>
+
+    <a href="info.html">
+    <button class="info-btn">ⓘ More Info</button>
+</a>
+</div>
+
+
+<section class="row">
+
+<h2>Trending Now</h2>
+
+<div class="cards">
+<a href="concerts.html">
+    <div class="card">Concerts</div>
+</a>
+<div class="card">Music Videos</div>
+<div class="card">Interviews</div>
+<div class="card">Live Shows</div>
+</div>
+
+</section>
+
+</body>
+</html>
